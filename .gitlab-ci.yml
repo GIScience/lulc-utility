@@ -15,6 +15,10 @@ unit_tests:
     PRE_COMMIT_HOME: "$CI_PROJECT_DIR/.cache/pre-commit"
     UV_CACHE_DIR: .uv-cache
     UV_LINK_MODE: copy
+    KUBERNETES_CPU_REQUEST: '2'
+    KUBERNETES_CPU_LIMIT: '2'
+    KUBERNETES_MEMORY_REQUEST: '4Gi'
+    KUBERNETES_MEMORY_LIMIT: '4Gi'
   cache:
     key: $CI_COMMIT_REF_NAME
     paths:
