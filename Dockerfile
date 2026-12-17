@@ -1,4 +1,4 @@
-ARG BASE_IMAGE=python:3.14-slim-bookworm
+ARG BASE_IMAGE=python:3.14-slim-trixie
 
 # Build stage: having a build stage means temp/cache files from the build aren't persisted in the final image
 FROM $BASE_IMAGE AS builder
@@ -16,7 +16,7 @@ ENV PATH="$UV_HOME/bin:$PATH"
 ARG UV_LINK_MODE=copy
 ARG UV_CACHE_DIR=$HOME/.cache/uv
 
-# Require git to install git dependencies
+# Require git to install git dependencies with uv
 RUN --mount=type=cache,target=/var/cache/apt,sharing=locked \
     --mount=type=cache,target=/var/lib/apt,sharing=locked \
     apt-get update && apt-get install -y --no-install-recommends git
