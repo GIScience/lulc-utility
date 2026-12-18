@@ -9,6 +9,8 @@ and this project mostly adheres to [Semantic Versioning](https://semver.org/spec
 
 ### Added
 
+- `CACHE_DIR` is now available to be set as an environment variable
+  ([#111](https://gitlab.heigit.org/climate-action/utilities/lulc-utility/-/work_items/111))
 - a nodata value to segmentation results
   ([#105](https://gitlab.heigit.org/climate-action/utilities/lulc-utility/-/work_items/105))
 - tiling to segmentation results

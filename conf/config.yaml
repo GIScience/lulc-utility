@@ -19,7 +19,7 @@ defaults:
 
 # Directory where all intermediate data is being stored
 cache:
-  dir: ./cache
+  dir: ${oc.env:CACHE_DIR,./cache}
   apply: False
 
 mlflow_registry:
