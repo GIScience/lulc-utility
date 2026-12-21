@@ -10,8 +10,9 @@ repos:
       # check other yaml files normally
       - id: check-yaml
         exclude: .gitlab-ci.yml
-
       - id: check-added-large-files
+        args: [ --enforce-all ]
+        exclude: data/world_generalized.geojson
       - id: detect-private-key
       - id: trailing-whitespace
   - repo: https://github.com/astral-sh/ruff-pre-commit

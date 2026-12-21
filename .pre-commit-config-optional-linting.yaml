@@ -3,4 +3,4 @@ repos:
     rev: v0.12.9
     hooks:
       - id: ruff-check
-        args: [--select, FIX, ERA, D417, D419]
+        args: [ --select, "FIX,ERA,D417,D419" ]

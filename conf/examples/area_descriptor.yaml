@@ -5,7 +5,7 @@
 # If both are provided, the file will be prioritized over the name.
 
 # Option 1. File: AOI can be provided as a filepath
-aoi_file: data/regierungsbezirk_karlsruhe.geojson
+aoi_file: data/training_cities_poland_germany.geojson
 
 # Optionally, provide an id column and ids to filter the aoi_file by (this config will be ignored if not present in the
 # aoi_file)

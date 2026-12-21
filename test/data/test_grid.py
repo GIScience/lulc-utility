@@ -6,7 +6,7 @@ from shapely import Polygon
 from lulc.data.grid import GridCalculator
 
 ROOT = Path(__file__).parent.parent.parent
-aoi_gdf = gpd.read_file(ROOT / 'data/regierungsbezirk_karlsruhe.geojson').query('osm_id == 285864')
+aoi_gdf = gpd.read_file(ROOT / 'data/training_cities_poland_germany.geojson').query('osm_id == 3107056')
 land_mask = gpd.read_file(ROOT / 'data/world_generalized.geojson')
 default_grid_calculator = GridCalculator(
     aoi_gdf=aoi_gdf,
@@ -32,4 +32,4 @@ def test_check_land_coverage_fails():
 
 def test_splitter():
     gridded_area = default_grid_calculator.split()
-    assert len(gridded_area) == 5
+    assert len(gridded_area) == 3
